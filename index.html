@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Barbearia Elite - Estilo, precisão e atitude em cada corte. Agende seu horário pelo WhatsApp.">
+        <meta name="keywords" content="barbearia, barbeiro, corte masculino, barba, fade, degradê">
+        <title>Barbearia Elite | João Barber</title>
+        
+        <!-- Favicon -->
+        <link rel="icon" href="img/icone.jpg" type="image/jpeg">
+        <link rel="shortcut icon" href="img/icone.jpg" type="image/jpeg">
+        <link rel="apple-touch-icon" href="img/icone.jpg">
+        
+        <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="#hero" class="logo">
+                <span class="logo-icon"><i class="fas fa-cut"></i></span>
+                <span class="logo-text">Barbearia Elite</span>
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#hero" class="nav-link">Início</a></li>
+                <li><a href="#about" class="nav-link">Sobre</a></li>
+                <li><a href="#services" class="nav-link">Serviços</a></li>
+                <li><a href="#portfolio" class="nav-link">Portfólio</a></li>
+                <li><a href="#testimonials" class="nav-link">Avaliações</a></li>
+                <li><a href="#contact" class="nav-link nav-cta">Contato</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-video-container">
+            <video autoplay muted loop playsinline class="hero-video">
+                <source src="videos/9737935-uhd_3840_2160_24fps.mp4" type="video/mp4">
+                Seu navegador não suporta vídeos HTML5.
+            </video>
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <span class="hero-subtitle">Barbearia Elite</span>
+            <h1 class="hero-title">João Barber</h1>
+            <p class="hero-tagline">Estilo, precisão e atitude em cada corte</p>
+            <a href="https://wa.me/5511999999999?text=Olá!%20Gostaria%20de%20agendar%20um%20horário." 
+               class="btn btn-primary btn-large" 
+               target="_blank" 
+               rel="noopener noreferrer">
+                <i class="fab fa-whatsapp"></i>
+                Agendar pelo WhatsApp
+            </a>
+        </div>
+        <div class="hero-scroll">
+            <span>Role para baixo</span>
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Sobre</span>
+                <h2 class="section-title">Conheça o Barbeiro</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-image">
+                    <div class="about-image-wrapper">
+                        <img src="img/experiencia.jpg" 
+                             alt="João Barber - Barbeiro Profissional" 
+                             loading="lazy">
+                    </div>
+                    <div class="experience-badge">
+                        <span class="experience-number">10+</span>
+                        <span class="experience-text">Anos de Experiência</span>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <h3>João Silva</h3>
+                    <p class="about-intro">
+                        Com mais de uma década dedicando sua vida à arte da barbearia, 
+                        João se tornou referência em cortes masculinos de alta qualidade 
+                        na região.
+                    </p>
+                    <p>
+                        Especialista em <strong>fades</strong>, <strong>degradês</strong> e 
+                        <strong>barbas desenhadas</strong>, combina técnica apurada com 
+                        um atendimento personalizado que transforma cada corte em uma 
+                        experiência única.
+                    </p>
+                    <p>
+                        Na <strong>Barbearia Elite</strong>, cada cliente é tratado como 
+                        VIP. Aqui, não se trata apenas de cortar cabelo — trata-se de 
+                        elevar sua autoestima e confiança.
+                    </p>
+                    <div class="about-highlights">
+                        <div class="highlight-item">
+                            <i class="fas fa-award"></i>
+                            <span>Certificado Internacional</span>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-users"></i>
+                            <span>+5.000 Clientes Atendidos</span>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-star"></i>
+                            <span>Avaliação 5 Estrelas</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services section" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Serviços</span>
+                <h2 class="section-title">Nossos Serviços</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="services-grid">
+                <div class="service-card featured">
+                    <div class="service-badge">Mais Procurado</div>
+                    <div class="service-icon">
+                        <i class="fas fa-cut"></i>
+                    </div>
+                    <h3>Corte + Barba</h3>
+                    <p>Corte personalizado + barba desenhada na navalha com toalha quente.</p>
+                    <div class="service-price">R$ 80,00</div>
+                    <a href="https://wa.me/5511999999999?text=Quero%20agendar%20Corte%20+%20Barba" 
+                       class="btn btn-outline" 
+                       target="_blank" 
+                       rel="noopener noreferrer">
+                        Agendar
+                    </a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-scissors"></i>
+                    </div>
+                    <h3>Corte</h3>
+                    <p>Corte masculino tradicional ou moderno, incluindo lavagem e finalização.</p>
+                    <div class="service-price">R$ 50,00</div>
+                    <a href="https://wa.me/5511999999999?text=Quero%20agendar%20Corte" 
+                       class="btn btn-outline" 
+                       target="_blank" 
+                       rel="noopener noreferrer">
+                        Agendar
+                    </a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <h3>Barba</h3>
+                    <p>Barba desenhada na navalha com toalha quente e hidratação.</p>
+                    <div class="service-price">R$ 40,00</div>
+                    <a href="https://wa.me/5511999999999?text=Quero%20agendar%20Barba" 
+                       class="btn btn-outline" 
+                       target="_blank" 
+                       rel="noopener noreferrer">
+                        Agendar
+                    </a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <h3>Sobrancelha</h3>
+                    <p>Acabamento e desenho de sobrancelha para um visual mais definido.</p>
+                    <div class="service-price">R$ 15,00</div>
+                    <a href="https://wa.me/5511999999999?text=Quero%20agendar%20Sobrancelha" 
+                       class="btn btn-outline" 
+                       target="_blank" 
+                       rel="noopener noreferrer">
+                        Agendar
+                    </a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-child"></i>
+                    </div>
+                    <h3>Corte Infantil</h3>
+                    <p>Corte especial para crianças até 12 anos com todo cuidado.</p>
+                    <div class="service-price">R$ 40,00</div>
+                    <a href="https://wa.me/5511999999999?text=Quero%20agendar%20Corte%20Infantil" 
+                       class="btn btn-outline" 
+                       target="_blank" 
+                       rel="noopener noreferrer">
+                        Agendar
+                    </a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <h3>Pigmentação</h3>
+                    <p>Pigmentação de barba e cabelo para preenchimento e definição.</p>
+                    <div class="service-price">R$ 60,00</div>
+                    <a href="https://wa.me/5511999999999?text=Quero%20agendar%20Pigmentação" 
+                       class="btn btn-outline" 
+                       target="_blank" 
+                       rel="noopener noreferrer">
+                        Agendar
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="portfolio section" id="portfolio">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Portfólio</span>
+                <h2 class="section-title">Nossos Trabalhos</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="portfolio-grid">
+                <div class="portfolio-item">
+                    <img src="img/Fade Degradê.jpg" 
+                         alt="Corte Fade Degradê" 
+                         loading="lazy">
+                    <div class="portfolio-overlay">
+                        <span>Fade Degradê</span>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?w=600&h=600&fit=crop" 
+                         alt="Barba Desenhada" 
+                         loading="lazy">
+                    <div class="portfolio-overlay">
+                        <span>Barba Desenhada</span>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="img/Corte Clássico.jpg" 
+                         alt="Corte Clássico" 
+                         loading="lazy">
+                    <div class="portfolio-overlay">
+                        <span>Corte Clássico</span>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="img/Corte Moderno.jpg" 
+                         alt="Corte Moderno" 
+                         loading="lazy">
+                    <div class="portfolio-overlay">
+                        <span>Corte Moderno</span>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?w=600&h=600&fit=crop" 
+                         alt="Barba e Bigode" 
+                         loading="lazy">
+                    <div class="portfolio-overlay">
+                        <span>Barba e Bigode</span>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="img/corte social.jpg" 
+                         alt="Corte Social" 
+                         loading="lazy">
+                    <div class="portfolio-overlay">
+                        <span>Corte Social</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials section" id="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Avaliações</span>
+                <h2 class="section-title">O Que Dizem Nossos Clientes</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "Melhor corte da região! O João é simplesmente incrível, 
+                        entende exatamente o que você quer. Saio sempre renovado."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <img src="https://ui-avatars.com/api/?name=Carlos+Santos&background=1a1a2e&color=d4af37&size=100" 
+                                 alt="Carlos Santos">
+                        </div>
+                        <div class="author-info">
+                            <h4>Carlos Santos</h4>
+                            <span>Cliente há 3 anos</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "Atendimento top! Ambiente agradável, profissionalismo 
+                        e um cafézinho que faz toda diferença. Recomendo demais!"
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <img src="https://ui-avatars.com/api/?name=Rafael+Oliveira&background=1a1a2e&color=d4af37&size=100" 
+                                 alt="Rafael Oliveira">
+                        </div>
+                        <div class="author-info">
+                            <h4>Rafael Oliveira</h4>
+                            <span>Cliente há 2 anos</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "Faço minha barba com o João há 5 anos. Ele é um verdadeiro 
+                        artista. O acabamento é perfeito e o atendimento é impecável."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <img src="https://ui-avatars.com/api/?name=Felipe+Costa&background=1a1a2e&color=d4af37&size=100" 
+                                 alt="Felipe Costa">
+                        </div>
+                        <div class="author-info">
+                            <h4>Felipe Costa</h4>
+                            <span>Cliente há 5 anos</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Pronto para transformar seu visual?</h2>
+                <p>Agende seu horário e experimente um atendimento de excelência.</p>
+                <a href="https://wa.me/5511999999999?text=Olá!%20Gostaria%20de%20agendar%20um%20horário." 
+                   class="btn btn-primary btn-large" 
+                   target="_blank" 
+                   rel="noopener noreferrer">
+                    <i class="fab fa-whatsapp"></i>
+                    Agendar Agora
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Contato</span>
+                <h2 class="section-title">Onde Estamos</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Endereço</h4>
+                            <p>Rua das Navalhas, 123 - Centro<br>São Paulo - SP</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Horário de Funcionamento</h4>
+                            <p>Segunda a Sexta: 09h às 19h<br>Sábado: 09h às 17h</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>WhatsApp</h4>
+                            <p>(11) 99999-9999</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fab fa-instagram"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Instagram</h4>
+                            <p><a href="https://instagram.com/barbeariaelite" 
+                                  target="_blank" 
+                                  rel="noopener noreferrer">@barbeariaelite</a></p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-map">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.1975778839176!2d-46.65219368502222!3d-23.561349584682944!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce59c8da0aa315%3A0xd59f9431f2c9776a!2sAv.%20Paulista%2C%20S%C3%A3o%20Paulo%20-%20SP!5e0!3m2!1spt-BR!2sbr!4v1620000000000!5m2!1spt-BR!2sbr" 
+                        width="100%" 
+                        height="100%" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="Localização da Barbearia Elite">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#hero" class="logo">
+                        <span class="logo-icon"><i class="fas fa-cut"></i></span>
+                        <span class="logo-text">Barbearia Elite</span>
+                    </a>
+                    <p>Estilo, precisão e atitude em cada corte.</p>
+                </div>
+                <div class="footer-social">
+                    <a href="https://instagram.com/barbeariaelite" 
+                       target="_blank" 
+                       rel="noopener noreferrer" 
+                       aria-label="Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="https://facebook.com/barbeariaelite" 
+                       target="_blank" 
+                       rel="noopener noreferrer" 
+                       aria-label="Facebook">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="https://wa.me/5511999999999" 
+                       target="_blank" 
+                       rel="noopener noreferrer" 
+                       aria-label="WhatsApp">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Barbearia Elite. Todos os direitos reservados.</p>
+                <p>Desenvolvido com <i class="fas fa-heart"></i> por João Barber</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/5511999999999?text=Olá!%20Gostaria%20de%20agendar%20um%20horário." 
+       class="whatsapp-float" 
+       target="_blank" 
+       rel="noopener noreferrer" 
+       aria-label="Falar no WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
